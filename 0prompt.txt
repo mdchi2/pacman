@@ -1,0 +1,10 @@
+modificar index.html
+no cambiar la jugabilidad
+
+titulo: Pacman shoot family
+
+version para PC y celular
+quitar texto teclas de juego para computadora y celular
+
+Agregar boton "❤️Donar❤️" y al hacer clic se dirija a https://sites.google.com/view/mariano-donar
+by Mariano Damian al lado del boton donar
